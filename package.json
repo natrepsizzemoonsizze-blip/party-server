@@ -1,0 +1,9 @@
+{
+  "name": "imqanex-party-server",
+  "version": "1.0.0",
+  "description": "Минимальный WebSocket-ретранслятор комнат (4-значный код) для Party Manager",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
